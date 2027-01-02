@@ -1,7 +1,7 @@
-// ==========================================================================
-// FILE    : src/navigation/Workspace.tsx (Temporary Stub ey'okugezesa Part 1)
-// PURPOSE : Okukakasa nti roles zonna ziyingira era POST /api/auth/logout ekola
-// ==========================================================================
+
+// FILE    : src/navigation/Workspace.tsx 
+
+
 
 import React, { useState } from 'react';
 import { ScrollView, Text, View } from 'react-native';
