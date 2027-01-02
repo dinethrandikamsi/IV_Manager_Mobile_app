@@ -1,8 +1,8 @@
-// ==========================================================================
+
 // MODULE  : Main Application Root
-// FILE    : App.tsx
+
 // PURPOSE : Splash Screen -> Session Restore (/auth/me) -> LoginScreen / Workspace
-// ==========================================================================
+
 
 import React, { useCallback, useEffect, useState } from 'react';
 import { StatusBar, StyleSheet, Text, View } from 'react-native';
