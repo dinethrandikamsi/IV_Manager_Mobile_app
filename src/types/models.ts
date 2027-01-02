@@ -1,9 +1,9 @@
-// ==========================================================================
+
 // MODULE  : Core TypeScript Interfaces
 // FILE    : src/types/models.ts
-// ==========================================================================
 
-// Singlish: App eke inna roles 4ma (ADMIN, DOCTOR, NURSE_IN_CHARGE, NURSE) - okkoma UPPERCASE
+
+//  App eke inna roles 4ma (ADMIN, DOCTOR, NURSE_IN_CHARGE, NURSE) - okkoma UPPERCASE
 export type UserRole = 'ADMIN' | 'DOCTOR' | 'NURSE_IN_CHARGE' | 'NURSE';
 
 // Singlish: Hospital ward ekaka model eka
@@ -12,7 +12,7 @@ export interface WardModel {
   name: string;
 }
 
-// Singlish: Login una user / Admin portal eke users list eke model eka
+// Login una user / Admin portal eke users list eke model eka
 export interface UserModel {
   id: number;
   name: string;
@@ -31,7 +31,7 @@ export interface BedModel {
   ward: WardModel;
 }
 
-// Singlish: Admin portal eken manage karana IoT IV monitor device eke model eka
+//  Admin portal eken manage karana IoT IV monitor device eke model eka
 export interface DeviceModel {
   id: number;
   deviceCode: string;
@@ -40,7 +40,7 @@ export interface DeviceModel {
   bed?: BedModel | null;
 }
 
-// Singlish: Saline / Blood product ekaka model eka
+//  Saline / Blood product ekaka model eka
 export interface ProductModel {
   id: number;
   name: string;
@@ -66,7 +66,7 @@ export interface IVSessionModel {
   bedAssignment?: BedAssignmentModel;
 }
 
-// Singlish: Doctor kenek patient ta liyana IV prescription eka
+//  Doctor kenek patient ta liyana IV prescription eka
 export interface PrescriptionModel {
   id: number;
   patientId: number;
@@ -80,7 +80,7 @@ export interface PrescriptionModel {
   ivSessions?: IVSessionModel[];
 }
 
-// Singlish: Patient kenekge details saha eyage prescriptions
+//  Patient kenekge details saha eyage prescriptions
 export interface PatientModel {
   id: number;
   name: string;
@@ -106,7 +106,7 @@ export interface BedAssignmentModel {
   monitor?: IVSessionModel;
 }
 
-// Singlish: Saline level adu unama Socket.IO/API haraha ena critical alert eka
+//  Saline level adu unama Socket.IO/API haraha ena critical alert eka
 export interface AlertModel {
   sessionId: number;
   bedNumber: string;
@@ -118,13 +118,13 @@ export interface AlertModel {
   deadline: string;
 }
 
-// Singlish: Forms.tsx wala dropdown / picker options walata generic type eka
+//  Forms.tsx wala dropdown / picker options walata generic type eka
 export interface SelectOption<T = number | string | boolean | null> {
   id: T;
   label: string;
 }
 
-// Singlish: Workspace.tsx eken Admin/Ward forms walata pass karana common save callback type eka
+//  Workspace.tsx eken Admin/Ward forms walata pass karana common save callback type eka
 export type SaveHandler = (
   path: string,
   method?: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE',
