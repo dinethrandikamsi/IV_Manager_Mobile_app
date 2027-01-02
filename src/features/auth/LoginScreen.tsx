@@ -1,6 +1,6 @@
-// ==========================================================================
-// FILE         : src/features/auth/LoginScreen.tsx
-// ==========================================================================
+
+// login screen
+
 
 import React, { useRef, useState } from 'react';
 import {
